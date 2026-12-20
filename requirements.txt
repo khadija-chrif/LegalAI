@@ -1,0 +1,8 @@
+# LegalAI - dépendances Python (testé avec Python 3.12 sous Windows 11)
+pymupdf
+pytesseract
+pillow
+langchain-text-splitters
+chromadb
+ollama
+streamlit

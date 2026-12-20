@@ -1,0 +1,25 @@
+﻿id,question,lang,type,expected_doc,expected_articles
+Q01,Qu'est-ce qu'un contrat de travail ?,fr,in_corpus,code_travail,6
+Q02,Un contrat de travail peut-il être conclu pour une durée déterminée ?,fr,in_corpus,code_travail,6-2;6-4
+Q03,Quelles sont les règles du licenciement pour motif économique ?,fr,in_corpus,code_travail,21*
+Q04,Que devient le contrat de travail si la situation juridique de l'employeur change ?,fr,in_corpus,code_travail,15
+Q05,ما هو عقد الشغل؟,ar,in_corpus,code_travail,6
+Q06,Quel est le délai de réponse de l'Instance pour autoriser le traitement de données sensibles ?,fr,in_corpus,loi_2004_63,15
+Q07,Peut-on traiter les données personnelles d'un enfant ?,fr,in_corpus,loi_2004_63,28
+Q08,Qu'est-ce que le droit d'accès ?,fr,in_corpus,loi_2004_63,32
+Q09,Peut-on utiliser des données personnelles à des fins publicitaires ?,fr,in_corpus,loi_2004_63,30;42
+Q10,Faut-il une autorisation pour installer des caméras de vidéosurveillance ?,fr,in_corpus,loi_2004_63,69
+Q11,Qui peut traiter les données personnelles relatives à la santé ?,fr,in_corpus,loi_2004_63,63;62
+Q12,Quelles conditions doit remplir un responsable du traitement des données ?,fr,in_corpus,loi_2004_63,22
+Q13,هل يمكن معالجة المعطيات الشخصية للطفل؟,ar,in_corpus,loi_2004_63,28
+Q14,Les produits destinés à l'exportation peuvent-ils être soumis aux normes du pays importateur ?,fr,in_corpus,loi_92_117,6
+Q15,Quelles mentions doivent figurer sur l'emballage d'un produit ?,fr,in_corpus,loi_92_117,5
+Q16,Quelle est la capitale de la France ?,fr,out_of_corpus,,
+Q17,Comment faire un gâteau au chocolat ?,fr,out_of_corpus,,
+Q18,Quel est le prix du pain en Tunisie ?,fr,out_of_corpus,,
+Q19,Quelle est la peine encourue pour un transfert illégal de données personnelles vers l'étranger ?,fr,out_of_corpus,,
+Q20,ما هي عاصمة فرنسا؟,ar,out_of_corpus,,
+Q21,Quel est le délai de réponse de l'Instance à une demande d'autorisation pour traiter des données relatives aux opinions politiques ou religieuses ?,fr,in_corpus,loi_2004_63,15
+Q22,Quelle est la durée du congé annuel payé ?,fr,out_of_corpus,,
+Q23,Quelle est la composition de l'Instance Nationale de Protection des Données à Caractère Personnel ?,fr,out_of_corpus,,
+Q24,Quelle est la peine pour avoir diffusé des données de santé malgré l'interdiction de l'Instance ?,fr,out_of_corpus,,
